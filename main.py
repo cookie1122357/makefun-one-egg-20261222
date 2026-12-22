@@ -1,7 +1,7 @@
 import os
 
-# v1 draft breakfast line.
-LINE = "One egg, fried in duck fat with lacy edges, crowned with chili crunch and flaky salt, rescued my toast from a very bleak breakfast."
+# v2: one technique (chili-crisp baste) plus garlicky yogurt, promotion twist.
+LINE = "One egg, basted in chili-crisp oil until the edges lace, over garlicky yogurt—breakfast just filed for a promotion."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
