@@ -1,6 +1,6 @@
+# v-final entry: the punchline hinges on texture, as the edges turn lacy and crisp in the chili-crisp oil.
 import os
 
-# v3: "lacy and crisp" doubles the texture cue before the promotion twist.
 LINE = "One egg, basted in chili-crisp oil until the edges turn lacy and crisp, over garlicky yogurt—breakfast just filed for a promotion."
 
 os.makedirs("/output", exist_ok=True)

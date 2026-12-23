@@ -7,3 +7,5 @@
 Entry for *One Egg, One Seriously Upgraded Breakfast* on make.fun.
 
 `main.py` writes the entry text to `/output/entry.txt`.
+
+Notes: this is a single-sentence entry, written to fit the 1–180 character one-liner format.
